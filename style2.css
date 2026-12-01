@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial; }
+header, footer { background: #234; color: white; padding: 20px; }
+header { display: flex; justify-content: space-between; }
+.layout { display: grid; grid-template-columns: 200px 1fr; gap: 20px; padding: 20px; }
+aside { background: #eee; padding: 20px; }
+.cards { display: flex; gap: 15px; }
+.cards div { background: #49c; color: white; padding: 25px; flex: 1; }
+@media (max-width: 600px) {
+ 
+}

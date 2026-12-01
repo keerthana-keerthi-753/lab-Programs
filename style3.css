@@ -1,0 +1,32 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial; line-height: 1.6; }
+
+header, footer {
+background: #1a1a2e; color: white;
+padding: 15px; text-align: center;
+}
+nav a { color: white; margin: 8px; }
+
+.hero {
+background: #16213e; color: white;
+text-align: center; padding: 40px 20px;
+}
+button {
+background: #e94560; color: white;
+padding: 12px 25px; border: 0; margin: 15px;
+}
+
+.features { display: grid; gap: 15px; padding: 20px; }
+.features div { background: #eee; padding: 25px; }
+
+@media (min-width: 768px) {
+header { display: flex; justify-content: space-between; }
+.features { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1024px) {
+.hero { padding: 100px; }
+.features { grid-template-columns: repeat(3, 1fr); }
+}
+
+
+
